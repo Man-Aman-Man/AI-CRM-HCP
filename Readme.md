@@ -428,24 +428,6 @@ Undo last change.
 - Export reports and timelines
 - Email and calendar integrations
 
----
-
-# 📸 Screenshots
-
-Create a `screenshots/` folder and add:
-
-- Dashboard.png
-- Summary.png
-- NextAction.png
-- Undo.png
-
-Then add:
-
-```markdown
-![Dashboard](screenshots/Dashboard.png)
-```
-
----
 
 # 🎯 Conclusion
 
